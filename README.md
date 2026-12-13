@@ -10,11 +10,19 @@
 * ~~com alternativa~~ com a alternativa
 * ~~participar a X~~ participar en X
 
-## Accents
+## Diacrítics
 
 ### E tancada
 
 accés
+
+### E oberta
+
+dièresi
+
+### I amb dièresi
+
+continuïtat
 
 ## Lèxic
 
