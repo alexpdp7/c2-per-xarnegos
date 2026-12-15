@@ -3,12 +3,22 @@
 ## Que
 
 * ~~valoració de que els alumnes~~ valoració (de què|del fet que) els alumnes
-* ~~redueix als que poden tenir~~ redueix als quals podens tenir
+* ~~redueix als que poden tenir~~ redueix als quals poden tenir
+* ~~un context on~~ un context en què (si no es tracta d'un lloc físic)
+* ~~per a que sigui~~ perquè sigui (subjuntiu)
 
 ## Preposicions
 
 * ~~com alternativa~~ com a alternativa
 * ~~participar a X~~ participar en X
+
+## Altres conjuncions
+
+* ~~com per~~ per
+
+## Pronoms febles
+
+* ~~hi ha prou amb...~~ n'hi ha prou amb...
 
 ## Diacrítics
 
@@ -24,10 +34,18 @@ dièresi
 
 continuïtat
 
+## L geminada
+
+* ~~el·laborar~~ elaborar
+
 ## Lèxic
 
 * ~~vàries entrevistes~~ (diverses|algunes|unes quantes) entrevistes (varis no és valor quantitatiu o indefinit)
 * ~~suggerència~~ suggeriment
+* ~~estàndar~~ estàndard
+* ~~tant *adjectiu o adverbi*~~ tan *adjectiu o adverbi*
+* ~~cicles formatius de grau mig~~ cicles formatius de grau mitjà
+* ~~tú~~ tu
 
 ## Apostrofació
 
