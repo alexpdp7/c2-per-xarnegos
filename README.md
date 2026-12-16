@@ -11,6 +11,7 @@
 
 * ~~com alternativa~~ com a alternativa
 * ~~participar a X~~ participar en X
+* ~~ajudar a X~~ ajudar X
 
 ## Altres conjuncions
 
